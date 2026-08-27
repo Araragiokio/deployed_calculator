@@ -1,3 +1,2 @@
 # deployed_calculator
-
-[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/Araragiokio/deployed_calculator)
+[try out the calculator⚡️](https://deployed-calculator-phi.vercel.app/)
